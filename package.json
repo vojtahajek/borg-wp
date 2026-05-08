@@ -1,0 +1,13 @@
+{
+  "name": "borg-starter",
+  "private": true,
+  "scripts": {
+    "dev": "npx tailwindcss -i ./assets/css/input.css -o ./assets/css/style.css --watch",
+    "build": "npx tailwindcss -i ./assets/css/input.css -o ./assets/css/style.css --minify",
+    "watch": "browser-sync start --proxy http://borg-vyvoj.local --files \"**/*.php, **/*.css, **/*.js\""
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0",
+    "browser-sync": "^3.0.4"
+  }
+}

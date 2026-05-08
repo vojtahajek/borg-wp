@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        @apply scroll-smooth;
+    }
+
+    body {
+        @apply bg-bo-black text-bo-white font-primary antialiased;
+    }
+
+    a {
+        @apply text-inherit no-underline;
+    }
+}
+
+@layer components {
+    .site-header.scrolled {
+        @apply bg-black/95 backdrop-blur-xl;
+    }
+
+    .custom-logo {
+        @apply !h-8 !w-auto;
+    }
+
+    .btn-primary {
+        @apply inline-block bg-white text-black px-8 py-3.5 text-sm font-medium tracking-wide
+               border border-white rounded-full uppercase text-center
+               hover:bg-white/80 transition-all;
+    }
+
+    .btn-secondary {
+        @apply inline-block border border-white text-white px-8 py-3.5 text-sm tracking-wide
+               rounded-full uppercase text-center
+               hover:bg-white/80 hover:text-black transition-all;
+    }
+
+    .btn-primary-light {
+        @apply inline-block bg-bo-black text-white px-8 py-3.5 text-sm font-medium tracking-wide
+               border border-bo-black rounded-full uppercase text-center
+               hover:bg-bo-black/80 transition-all;
+    }
+
+    .btn-secondary-light {
+        @apply inline-block border border-bo-black text-bo-black px-8 py-3.5 text-sm tracking-wide
+               rounded-full uppercase text-center
+               hover:bg-bo-black/80 hover:text-white transition-all;
+    }
+
+    .mobile-menu.open {
+        @apply opacity-100 visible;
+    }
+
+    .menu-toggle.active span:nth-child(1) {
+        @apply translate-y-[6.5px] rotate-45;
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+        @apply opacity-0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+        @apply -translate-y-[6.5px] -rotate-45;
+    }
+
+    .wpcf7 input[type="text"],
+    .wpcf7 input[type="email"],
+    .wpcf7 input[type="tel"],
+    .wpcf7 textarea {
+        @apply w-full border-b border-black pb-3 bg-transparent text-sm md:text-base
+               text-black placeholder-black/70 focus:outline-none focus:border-black
+               transition-colors rounded-none;
+    }
+
+    .wpcf7 textarea {
+        @apply resize-none;
+    }
+
+    .wpcf7 .wpcf7-submit {
+        @apply bg-bo-black text-white px-8 py-3.5 text-sm font-medium tracking-wide
+               border border-bo-black rounded-full uppercase cursor-pointer
+               hover:bg-bo-black/80 transition-all;
+    }
+}
+
+@layer utilities {
+    .invert {
+        filter: invert(1);
+    }
+}
